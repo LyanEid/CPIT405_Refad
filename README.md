@@ -1,5 +1,12 @@
 # Refad | رِفاد
 
+Made By:
+Dan Alghamdi
+Lyan albalwei
+Shaden Alzahrani
+Alaa Aljohani
+
+
 Refad is our CPIT405 project and a preview of our future graduation project. It helps people decide what
 kind of business Jeddah's neighborhoods need. Residents suggest businesses for their neighborhood and
 support each other's suggestions. Investors use those suggestions,along with example cost and
